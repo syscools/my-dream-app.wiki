@@ -29,4 +29,8 @@ export class AppComponent {
 }
 ````
 
-And then, **ng serve --host 0.0.0.0**
+And then, **ng serve --host 0.0.0.0**. I started my container and exposed port in host something like:
+````
+docker run -it --net=host -v /c/Users/smeagol/Desktop/stargate:/stargate ubuntu bash
+````
+So, I open up browser and open http://192.168.99.100:4200 to view the page. I am using Windows 7 and Docker is not native here unlike in Linux. That is why, I have to exposed the networking interface into the container so that I can just access it from the Docker host. I also shared a folder between Docker host (boot2docker.iso) and Windows 7.
