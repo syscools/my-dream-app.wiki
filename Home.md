@@ -1,4 +1,16 @@
 # Welcome to the my-dream-app wiki!
+### Thu, Apr 06, 2017  1:06:18 AM
+971f2a63c1a36b295cea3787282667e372ccb57d
+
+So webpack successfully compiled but browser debug console shows errors saying cannot find BrowserAnimationsModule and the animation is not working. The fix is tricky as usual, in this order:
+
+1. npm config set user 0
+2. npm config set unsafe-perm true
+3. npm install -g sm
+4. npm install @angular/animations --save
+
+And then everything works.
+
 ### Wed, Apr 05, 2017  7:50:27 AM
 Today I did the following things:
 1. Start f2ftestshell docker container
